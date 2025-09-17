@@ -1,0 +1,150 @@
+*{
+    border-radius: 10px;
+    font-family: "DM Sans";
+}
+body{
+    background-color: rgb(245, 242, 242);
+}
+.grid{
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-areas: "d1 d2 d2 d3" "d1 d2 d2 d3" "d1 d2 d2 d3" "d1 d2 d2 d3" "d1 d4 d5 d3" "d6 d4 d5 d3" "d6 d4 d5 d3" "d6 d7 d8 d8" "d6 d7 d8 d8" "d6 d7 d8 d8";
+    gap:10px
+}
+.my-div1 span{
+    color:hsl(256, 67%, 59%);
+}
+h2{
+    width: 50%;
+}
+.my-div1{
+    grid-area: d1;
+    background-color: hsl(31, 66%, 93%);
+    display: flex;
+    flex-flow: column wrap;
+    align-items: center;
+    justify-content: center;
+}
+.my-div1 img{
+ width: 70%;
+}
+.my-div2 span{
+    color:hsl(39, 100%, 71%);
+}
+.my-div2{
+    grid-area: d2;
+    background-color: hsl(256, 67%, 59%);
+    display: flex;
+    flex-flow: column wrap;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.my-div3{
+    grid-area: d3;
+    background-color: hsl(254, 88%, 90%);
+}
+.my-div3 img{
+    transform: translateX(70%);
+    margin-left:-300px;
+    height: 60%;
+}
+.my-div3 h2{
+    margin-left: 20%;
+}
+.my-div3 p{
+    width: 70%;
+    margin-left: 20%;
+}
+.my-div4{
+    background-color: hsl(39, 100%, 71%);
+    grid-area: d6;
+    display: flex;
+    flex-flow:column wrap;
+    align-items: center;
+    justify-content: center;
+}
+.my-div4 img{
+    height: 30%;
+    width: 90%;
+}
+.my-div3 div, .my-div5 div{
+    overflow: hidden;
+}
+.my-div5{
+    grid-area: d4;
+    background-color: hsl(0, 0%, 100%);
+    display:flex;
+    flex-flow: column wrap;
+    align-items: center;
+}
+.my-div5 img{
+    transform: translateX(60%);
+    margin-left: -400px;
+}
+.my-div6{
+    grid-area: d5;
+    background-color: hsl(39, 100%, 71%);
+    position: relative;
+    padding-left:20px;
+}
+
+.my-div6 img{
+    width: 80%;
+    position: absolute;
+    bottom: 0;
+}
+.my-div7{
+    grid-area: d7;
+    background-color: hsl(0, 0%, 100%);
+    display: flex;
+    flex-flow:column wrap;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+.my-div1 h1{
+    font-size:40px;
+}
+.my-div7 img{
+  width: 70%;
+}
+.my-div8{
+    grid-area: d8;
+    background-color: hsl(256, 67%, 59%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:white
+}
+.my-div8 img{
+   width: 40%;
+   height: 80%;
+}
+@media (max-width:900px){
+   .grid{
+    grid-template-areas: "d2 d2" "d4 d4"  "d5 d5"  "d5 d5" "d5 d5" "d3 d3" "d3 d3" "d8 d8" "d8 d8" "d7 d7" "d1 d1" "d6 d6";
+   }
+   .my-div6{
+    display: flex;
+    flex-flow: row nowrap;
+    position:static;
+    justify-content: space-evenly;
+    align-items: center;
+   }
+   .my-div6 img{
+    height: 80px;
+    width: 100px;
+    position: static;
+   }
+   .my-div4{
+    display: flex;
+    flex-flow: row nowrap;
+   }
+   .my-div4 img{
+    height: 40%;
+    width: 40%;
+   }
+
+}

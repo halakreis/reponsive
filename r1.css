@@ -1,0 +1,139 @@
+*{
+    box-sizing: border-box;
+    margin-top: 10px;
+    font-family: "Bai Jamjuree";
+    padding-top: 10px;
+}
+.grid{
+    width: 100%;
+    height: 1000px;
+    display:grid;
+    grid-template-areas: "h h h h h h" "h h h h h h" "h h h h h h" "m m m m m m"
+                          "m m m m m m" "m m m m m m" "m m m m m m" "m m m m m m"
+                          "m m m m m m" "m m m m m m" "m m m m m m" "m m m m m m"
+                          "m m m m m m" "m m m m m m" "m m m m m m" "m m m m m m"
+                          "m m m m m m" "m m m m m m" "f f f f f f";
+    text-align: center;
+}
+header{
+    grid-area: h;
+    background-image: url(bg-header-desktop.png);
+}
+main{
+    grid-area: m;
+}
+footer{
+    grid-area: f;
+    background-color: hsl(200, 21%, 89%);
+    position: relative;
+    padding: 10px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-evenly;
+}
+.my-flex1{
+    display: flex;
+    align-items: center;
+}
+.my-div1{
+    text-align: left;
+    margin-left: 10%;
+}
+
+p{
+    color: hsl(201, 11%, 66%);
+    margin-top: -20px;
+}
+span{
+    color: hsl(210, 10%, 33%);
+}
+button{
+    color: white;
+    width: 25%;
+    border:1px solid transparent;
+    border-radius: 20px;
+    padding: 10px;
+    margin: 10px;
+}
+.button1{
+    background-color: hsl(171, 66%, 44%);
+    box-shadow: 0 0 5px 0 hsl(171, 66%, 44%);
+}
+.button2{
+    background-color: hsl(233, 100%, 69%);
+    box-shadow: 0 0 5px 0 hsl(233, 100%, 69%);
+}
+.my-flex2{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.my-div2{
+    display: inline-block;
+    width: 20%;
+}
+.my-flex3{
+    width: 50%;
+    display: inline-flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.my-flex4{
+    width: 20%;
+    display: inline-flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.flex{
+ display: flex;
+ justify-content: space-evenly;
+}
+.babyflex{
+    display: inline-flex;
+    flex-flow: column wrap;
+    margin-right: 30px;
+    justify-content: flex-start;
+}
+
+.babyflex img{
+    align-self: center;
+}
+span:hover{
+    color:hsl(171, 66%, 44%);
+}
+button:hover{
+    cursor: pointer;
+}
+@media (max-width:930px){
+header img{
+    width: 30%;
+}
+p{
+    width: 50%;
+    margin: auto;
+}
+button{
+    width:70%;
+   
+}
+.my-flex1{
+    flex-wrap: wrap;
+}
+.my-flex1 img{
+    width: 80%;
+    margin: auto;
+}
+.my-div1{
+    display: block;
+    text-align: center;
+    margin: auto;   
+}
+[alt="hello"]{
+    width: 80%;
+}
+.flex, .my-flex2, footer, .my-flex3{
+    flex-direction: column;
+    align-items: center;
+}
+
+}
